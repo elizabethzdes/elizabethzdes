@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi! I'm Fatima
 
-<!--
-**elizabethzdes/elizabethzdes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a first-year college student. I study programming, algorithms, and databases. I build Telegram bots, desktop apps, and web projects using Python and AI tools.
 
-Here are some ideas to get you started:
+Skills
+  Languages: Python, SQL
+  Tools & Libraries: PostgreSQL, pgAdmin, PyQt6, VS Code, Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+ [Portfolio Website](https://github.io) — my personal web page built with AI tools.
+  Finance Telegram Bot — expense and budget tracker (Python, PostgreSQL).
+  Weather App — desktop app showing real-time weather forecasts (Python, PyQt6).
+  Telegram Bot — custom bot with database integration (Python, SQL).
+
+Contact
+Email: your_email@example.com
+  
