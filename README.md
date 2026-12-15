@@ -7,11 +7,11 @@ Skills
   Tools & Libraries: PostgreSQL, pgAdmin, PyQt6, VS Code, Git, GitHub
 
 Projects
- [Portfolio Website](https://github.io) — my personal web page built with AI tools.
+ [Portfolio Website: elizabethzdes.github.io) — my personal web page built with AI tools.
   Finance Telegram Bot — expense and budget tracker (Python, PostgreSQL).
   Weather App — desktop app showing real-time weather forecasts (Python, PyQt6).
   Telegram Bot — custom bot with database integration (Python, SQL).
 
 Contact
-Email: your_email@example.com
+Email: elizabethnaprolom@gmail.com
   
